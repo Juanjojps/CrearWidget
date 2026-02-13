@@ -1,0 +1,9 @@
+README.md
+pyproject.toml
+modern_toggle_juanjo.egg-info/PKG-INFO
+modern_toggle_juanjo.egg-info/SOURCES.txt
+modern_toggle_juanjo.egg-info/dependency_links.txt
+modern_toggle_juanjo.egg-info/requires.txt
+modern_toggle_juanjo.egg-info/top_level.txt
+modern_toggle_widget/__init__.py
+modern_toggle_widget/toggle.py
